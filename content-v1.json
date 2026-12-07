@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-10-03T12:14:08.602Z",
-  "publishedAt": "2026-10-03T12:14:08.602Z",
+  "revision": "2026-12-07T11:11:00.498Z",
+  "publishedAt": "2026-12-07T11:11:00.498Z",
   "supportedLocales": [
     "en",
     "de"
@@ -450,26 +450,26 @@
     },
     "offer": {
       "isEnabled": true,
-      "activeFrom": "2026-09-28",
-      "activeThrough": "2026-10-31",
+      "activeFrom": "2026-12-07",
+      "activeThrough": "2027-01-03",
       "eyebrow": {
-        "en": "Ciao 🇮🇹!",
-        "de": "Ciao 🇮🇹! "
+        "en": "Hey Neighbor, ",
+        "de": "Komm auf einen Kaffee vorbei! "
       },
       "headline": {
-        "en": "Italian Breakfast! ",
-        "de": "Italienisches Frühstück!"
+        "en": "Come by for a coffee! 🤗",
+        "de": "- 10% "
       },
       "highlight": {
-        "en": "€6.10",
+        "en": "10% off on all drinks ",
         "de": "€6,10"
       },
       "text": {
-        "en": "One cappuccino. One butter croissant. Better together.",
+        "en": "something we give back for a chance to get to know each other better! 🫶",
         "de": "Ein Cappuccino. Ein Buttercroissant. Passt einfach."
       },
       "validityLabel": {
-        "en": "Limited offer",
+        "en": "in this first month ",
         "de": "Solange der Vorrat reicht."
       },
       "footer": {
