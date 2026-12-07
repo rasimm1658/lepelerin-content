@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-07T11:11:00.498Z",
-  "publishedAt": "2026-12-07T11:11:00.498Z",
+  "revision": "2026-12-07T11:13:24.255Z",
+  "publishedAt": "2026-12-07T11:13:24.255Z",
   "supportedLocales": [
     "en",
     "de"
@@ -453,11 +453,11 @@
       "activeFrom": "2026-12-07",
       "activeThrough": "2027-01-03",
       "eyebrow": {
-        "en": "Hey Neighbor, ",
+        "en": "GRAND OPENING!  ",
         "de": "Komm auf einen Kaffee vorbei! "
       },
       "headline": {
-        "en": "Come by for a coffee! 🤗",
+        "en": "Hey, come by for a coffee! 🤗",
         "de": "- 10% "
       },
       "highlight": {
@@ -469,7 +469,7 @@
         "de": "Ein Cappuccino. Ein Buttercroissant. Passt einfach."
       },
       "validityLabel": {
-        "en": "in this first month ",
+        "en": "in February 2027",
         "de": "Solange der Vorrat reicht."
       },
       "footer": {
