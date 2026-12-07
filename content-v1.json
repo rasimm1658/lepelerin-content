@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-07T11:13:24.255Z",
-  "publishedAt": "2026-12-07T11:13:24.255Z",
+  "revision": "2026-12-07T11:18:26.428Z",
+  "publishedAt": "2026-12-07T11:18:26.428Z",
   "supportedLocales": [
     "en",
     "de"
@@ -454,23 +454,23 @@
       "activeThrough": "2027-01-03",
       "eyebrow": {
         "en": "GRAND OPENING!  ",
-        "de": "Komm auf einen Kaffee vorbei! "
+        "de": "GRAND OPENING!"
       },
       "headline": {
-        "en": "Hey, come by for a coffee! 🤗",
-        "de": "- 10% "
+        "en": "Come by for a coffee! 🤗",
+        "de": "Komm auf einen Kaffee vorbei! 🤗"
       },
       "highlight": {
         "en": "10% off on all drinks ",
-        "de": "€6,10"
+        "de": "10 % auf alle Getränke"
       },
       "text": {
         "en": "something we give back for a chance to get to know each other better! 🫶",
-        "de": "Ein Cappuccino. Ein Buttercroissant. Passt einfach."
+        "de": "als Dankeschön fürs Vorbeischauen. Wir freuen uns, dich kennenzulernen! 🫶"
       },
       "validityLabel": {
         "en": "in February 2027",
-        "de": "Solange der Vorrat reicht."
+        "de": "Im Februar 2027"
       },
       "footer": {
         "en": "",
